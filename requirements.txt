@@ -1,0 +1,22 @@
+# Core computer vision
+opencv-python
+numpy
+
+# Object detection
+ultralytics
+
+# Face & gaze detection (stable for Python 3.11)
+mediapipe==0.10.14
+
+# Audio monitoring
+pyaudio
+
+# System & environment checks
+psutil
+
+# UI / Dashboard
+streamlit
+
+# (Optional – future API usage)
+fastapi
+uvicorn
